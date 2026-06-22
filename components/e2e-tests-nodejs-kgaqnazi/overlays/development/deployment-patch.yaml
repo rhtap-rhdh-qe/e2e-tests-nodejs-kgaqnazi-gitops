@@ -12,5 +12,5 @@ spec:
   template:
     spec:
       containers:
-        - image: quay.io/rhtap_qe/e2e-tests-nodejs-kgaqnazi:aade524f53c6b8ff05b04c5edd1bdedada696081
+        - image: quay.io/rhtap_qe/e2e-tests-nodejs-kgaqnazi:5f162fa0e80aa19db73cf713e1bde6d343c6dc09
           name: container-image
